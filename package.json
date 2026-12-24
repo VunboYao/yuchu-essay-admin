@@ -28,7 +28,7 @@
     "@tiptap/starter-kit": "^3.31.3",
     "ali-oss": "^6.23.0",
     "antd": "^6.6.0",
-    "axios": "^1.19.0",
+    "axios": "^1.22.0",
     "react": "^19.2.8",
     "react-dom": "^19.2.8",
     "react-hook-form": "^7.85.0",
